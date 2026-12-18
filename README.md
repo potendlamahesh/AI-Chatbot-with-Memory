@@ -99,3 +99,9 @@ Visit: https://console.groq.com/keys (free tier available)
 - Use **temperature 0.7–1.0** for creative tasks
 - Click **"New Conversation"** to clear memory and start fresh
 - Use **quick prompt buttons** at the bottom for common document tasks
+
+## Screenshots
+
+| Chat | Features |
+|---|---|
+| <img src="https://raw.githubusercontent.com/potendlamahesh/freelacer-/main/assets/images/chatbot-chat.jpg" width="260"> | <img src="https://raw.githubusercontent.com/potendlamahesh/freelacer-/main/assets/images/chatbot-features.jpg" width="260"> |
